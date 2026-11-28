@@ -3,8 +3,11 @@ I used to use my Amazon wishlist as my universal spot for all things. Unfortunat
 Some of these items I've eyed getting for myself when the time is right, the sale is on, the winds in the east, mist coming in, etc. and others I think "That's nice and I kinda want it but wouldn't be willing to buy it right now".
 
 ## Top items
-1. [AstroBot (Digital Deluxe Edition) ($70)](https://www.playstation.com/en-us/games/astro-bot/)
-2. [Pokemon Iconic Trainer Moments Poke Ball (72154) ($300)](https://www.lego.com/en-us/product/iconic-trainer-moments-poke-ball-72154)
+1. [Nyxi Hyperion 3 Wireless Switch 2 Joypads ($170)](https://nyxigame.com/products/nyxi-hyperion-3-wireless-joypad-for-switch-2)
+2. [Yoshi and the Mysterious Book ($60)](https://www.nintendo.com/us/store/products/yoshi-and-the-mysterious-book-switch-2/)
+3. [Pokemon LeafGreen ($20)](https://www.nintendo.com/us/store/products/english-pokemon-leafgreen-version-switch/)
+4. [Pokemon FireRed ($20)](https://www.nintendo.com/us/store/products/english-pokemon-firered-version-switch/)
+
 
 ## Board Games
 This is my latest & greatest & most expensive hobby. Harry Potter: Hogwarts Battle (a cooperative, deck-building game) got me really into this kind of hobby in 2021. Now, I'm huge into any kind of highly-rated board game, **especially co-operative games** since those are ones I can get Jane (and maybe you) to play too! Here's some I don't have that I've got my eye on:
@@ -59,7 +62,6 @@ Video games have been my go-to destresser/relaxation tool since I was introduced
     - [Unicorn Overlord ($60)](https://go.skimresources.com/?id=1025X1701642&xs=1&url=https%3A%2F%2Fwww.nintendo.com%2Fus%2Fstore%2Fproducts%2Funicorn-overlord-switch%2F%3Fsrsltid%3DAfmBOorHCQ3B1QAW48TdH5Ma1aZWpJshNaYFB5yUozrETT6iVVI91wwG&xcust=__pl1214awD__23842297__________________)
     - [Dragon Quest III HD-2D Remake ($60)](https://www.nintendo.com/us/store/products/dragon-quest-iii-hd-2d-remake-switch/?utm_source=etailers&utm_medium=internal_sqex)
 - Playstion Store gift cards in order to get:
-	- [AstroBot (Digital Deluxe Edition) ($70)](https://www.playstation.com/en-us/games/astro-bot/)
 	- [Assassin's Creed Black Flag Resynced ($70)](https://www.playstation.com/en-us/games/assassins-creed-black-flag-resynced/?et_rid=&et_cid=260430-PRJOBSD-GL-3RD-B-FLX&Linkid=260430-PRJOBSD-GL-3RD-B-FLX&emcid=em-3r-533947)
     - [Like a Dragon: Infinite Wealth DLC ($66)](https://store.playstation.com/en-us/product/UP0177-PPSA06435_00-ULTIMATEEDITION0/)
     - [Marvel's Spider-Man 2 Digital Deluxe Edition ($80)](https://www.playstation.com/en-us/games/marvels-spider-man-2/)
@@ -78,11 +80,8 @@ I usually prefer a Kindle or EPUB book version of the book, but I don't mind the
 - [My Pokémon Baking Book ($28)](https://www.pokemoncenter.com/product/707E12105/my-pokemon-baking-book/?subid=82593449)
 - [Genki Volume 1 (Learning Japanese Textbook + Workbook) ($37 + $20)](https://www.amazon.com/Genki-Vol-1-Textbook-3e-ed/dp/4789017303?tag=polygon05-20&ascsubtag=__pl0211awD__466750__________________)
 
-
 ## LEGO
 I've been a lifelong LEGO builder, and I have no plans on stopping anytime soon (especially now that I've got Daniel into them!). I of course appreciate the larger, more complex sets, so a gift card toward LEGO is always appreciated! Otherwise, I generally collect/love to build sets from the Harry Potter, Star Wars, Architecture/world wonders, and LEGO City collections. I do have a policy that I *don't build any Harry Potter sets until I can build them with Daniel (as part of a tradition/idea from Jane*. Here's a few on my wishlist:
-- [Pokemon Iconic Trainer Moments Poke Ball (72154) ($300)](https://www.lego.com/en-us/product/iconic-trainer-moments-poke-ball-72154)
-- [Holiday House (11387) ($120)](https://www.lego.com/en-us/product/holiday-house-11387?CMP=AFC-AffiliateUS-aH1gnOErcGI-3627915-1606623-10)
 - [Harry Potter: Dumbledore's Office Book Nook (76478) ($130)](https://www.lego.com/en-us/product/book-nook-dumbledores-office-76478)
 - [Harry Potter: Hogwarts Moment Herbology Class (76384) ($83)](https://www.amazon.com/dp/B09Q19LYLY/?coliid=I3JJ726679XJM6&colid=1557LK19HNV8Y&psc=1&ref_=list_c_wl_lv_ov_lig_dp_it)
 - [Harry Potter: Hogwarts Moment: Charms Class (76385)](https://www.amazon.com/dp/B08HVZVWZT/?coliid=I1IV40K3NMF4YV&colid=1557LK19HNV8Y&psc=1&ref_=list_c_wl_lv_ov_lig_dp_it)
@@ -90,10 +89,7 @@ I've been a lifelong LEGO builder, and I have no plans on stopping anytime soon 
 - [Harry Potter: Gringotts Wizarding Bank Collector's Edition (76417) ($430)](https://www.lego.com/en-us/product/gringotts-wizarding-bank-collectors-edition-76417)
 - [Harry Potter: Hogwarts Castle: Hospital Wing (76463) ($100)](https://www.lego.com/en-us/product/hogwarts-castle-hospital-wing-76463)
 - [Harry Potter: Book Nook Dumbledore's Office (76478) ($130)](https://www.lego.com/en-us/product/book-nook-dumbledores-office-76478)
-- [Harry Potter: Knockturn Alley Wizarding Shops (76471) ($120)](https://www.lego.com/en-us/product/knockturn-alley-wizarding-shops-76471)
-- [Harry Potter: Sorceror's Stone Collector's Edition (76466) ($170)](https://www.lego.com/en-us/product/sorcerers-stone-collectors-edition-76466?CMP=AFC-AffiliateUS-je6NUbpObpQ-2454844-1964308-10)
 - [The Legend of Zelda: Great Deku Tree (77092) ($300)](https://www.lego.com/en-us/product/great-deku-tree-2-in-1-77092)
-- [The Lord of the Rings: Barad-Dur (10333) ($460)](https://www.lego.com/en-us/product/the-lord-of-the-rings-barad-dur-10333)
 - [The Lord of the Rings: Rivendell ($500)](https://www.lego.com/en-us/product/the-lord-of-the-rings-rivendell-10316)
 - [The Lord of the Rings: The Shire (10354) ($270)](https://www.lego.com/en-us/product/the-lord-of-the-rings-the-shire-10354)
 - [The Lord of the Rings: Minas Tirith (11377) ($650)](https://www.lego.com/en-us/product/the-lord-of-the-rings-minas-tirith-11377?CMP=AFC-AffiliateUS-je6NUbpObpQ-2454844-1964308-10)
@@ -110,7 +106,6 @@ I've been a lifelong LEGO builder, and I have no plans on stopping anytime soon 
 - [Cozy House (31139) ($60)](https://www.lego.com/en-us/product/cozy-house-31139)
 - [Alpine Lodge ($100)](https://www.lego.com/en-us/product/alpine-lodge-10325)
 - [Family Christmas Tree ($330)](https://www.lego.com/en-us/product/family-christmas-tree-41843)
-- [Holiday Express Train (10361) ($130)](https://www.lego.com/en-us/product/holiday-express-train-10361)
 - [One Piece: The Baratie Floating Restaurant (75640) ($330)](https://www.lego.com/en-us/product/the-baratie-floating-restaurant-75640)
 - [Death Star (75419) ($1000)](https://www.lego.com/en-us/product/death-star-75419)
 - [Star Wars: Venator-Class Republic Attack Cruiser (75367) ($650)](https://www.lego.com/en-us/product/venator-class-republic-attack-cruiser-75367)
@@ -132,8 +127,8 @@ I've been a lifelong LEGO builder, and I have no plans on stopping anytime soon 
 - Meal delivery services (used to really enjoy HelloFresh/Blue Apron since I didn't have to plan what to shop/cook for the week)
 
 ### Other
-- [Magic Puzzles Series Four Bundle ($65)](https://magicpuzzlecompany.com/products/series-four-bundle)
-- [Magic Puzzles Series Five Bundle ($65)](https://magicpuzzlecompany.com/products/series-5-bundle)
+- [Logitech MX Master 4 ($120)](https://www.logitech.com/en-us/shop/p/mx-master-4-special-edition.910-008019?utm_source=MCE&utm_medium=Email&utm_campaign=Direct_FY27_Q3_AMR_US_Logitech_MX_Master4_Creator_Edition_Launch&utm_term=NPI&utm_audience=)
+- [Combustion Predictive Thermometer Starter Kit ($349)](https://combustion.inc/products/2-predictive-thermometers-with-wifi-display)
 - [TW1868 Retro-Typewriter Keyboard ($110)](https://www.7keysworld.com/products/tw1868-retro-typewriter-keyboard)
 - [NYT Puzzle Mania Books ($7)](https://store.nytimes.com/products/puzzle-mania-nov-2025?variant=43845603622982)
 - [Crunchlabs Hack Pack subscription](https://www.crunchlabs.com/products/hack-pack-subscription?product-handle=hack-pack-subscription-pay-annually)
@@ -149,7 +144,6 @@ I've been a lifelong LEGO builder, and I have no plans on stopping anytime soon 
 - [TwelveSouth MagicBridge Extended (in Black) ($50)](https://www.twelvesouth.com/products/magicbridge)
 - [TwelveSouth HighRise Pro for Apple Studio Display ($150)](https://www.amazon.com/Twelve-South-MacBooks-Ergonomic-Height-Adjustable/dp/B0C91LSCDL?th=1)
 - [Pokemon Johto Rainbow Puzzle ($20)](https://www.pokemoncenter.com/product/710E11936/johto-rainbow-puzzle-1-000-pieces)
-- [Withings Body Scan ($400)](https://www.withings.com/us/en/body-scan)
 - [Warp macOS app ($7)](https://mkchoi212.gumroad.com/l/qjkjf)
 - [Nova subscription for 1-year ($99)](https://nova.app/buy/)
 - [Pokémon Region Maps Posters 9-pack ($15)](https://www.pokemoncenter.com/product/710-97605/pokemon-region-maps-posters-9-pack)
